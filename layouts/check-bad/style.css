@@ -1,0 +1,18 @@
+:scope {
+  --min-name: #ffffff;
+  --min-bio: #c9c9d2;
+  --min-handle: var(--set-accent);
+  background: #121216;
+}
+
+.l-page {
+  display: grid;
+  gap: 14px;
+  width: min(560px, 100%);
+  margin: 0 auto;
+  padding: 56px 16px;
+}
+
+.l-title { color: var(--set-accent); font-weight: 700; }
+.min-handle, .min-social, .min-connections { justify-content: flex-start; margin-top: 0; }
+@import "x";
