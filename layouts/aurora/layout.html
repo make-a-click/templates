@@ -1,0 +1,15 @@
+<div class="l-page">
+  <header class="l-card">
+    <slot name="avatar"></slot>
+    <div class="l-who">
+      <div class="l-line"><slot name="name"></slot><slot name="badges"></slot></div>
+      <slot name="handle"></slot>
+    </div>
+    <slot name="bio"></slot>
+    <slot name="info"></slot>
+    <slot name="social"></slot>
+    <slot name="connections"></slot>
+  </header>
+  <main class="l-main"><slot name="widgets"></slot></main>
+  <footer class="l-comments"><slot name="comments"></slot></footer>
+</div>

@@ -1,0 +1,20 @@
+<div class="l-window">
+  <div class="l-bar" aria-hidden="true"><i class="l-dot"></i><i class="l-dot"></i><i class="l-dot"></i><span class="l-title" data-text="host"></span></div>
+  <div class="l-body">
+    <p class="l-prompt" aria-hidden="true"><span class="l-host" data-text="host"></span> ~ $ <span class="l-command" data-text="command"></span></p>
+    <header class="l-profile">
+      <slot name="avatar"></slot>
+      <div class="l-who">
+        <div class="l-line"><slot name="name"></slot><slot name="badges"></slot></div>
+        <slot name="handle"></slot>
+        <slot name="bio"></slot>
+        <slot name="info"></slot>
+      </div>
+    </header>
+    <slot name="social"></slot>
+    <slot name="connections"></slot>
+    <p class="l-prompt" aria-hidden="true"><span class="l-host" data-text="host"></span> ~ $ <span class="l-command">ls links/</span><span data-if="cursor"><i class="l-cursor"></i></span></p>
+    <slot name="widgets"></slot>
+    <slot name="comments"></slot>
+  </div>
+</div>

@@ -1,0 +1,65 @@
+:scope {
+  --min-name: #f0f6fc;
+  --min-bio: #c3ccd6;
+  --min-handle: var(--set-accent);
+  --min-heading: var(--set-accent);
+  padding: 48px 16px;
+  background: var(--set-paper);
+  font-family: ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+.l-window {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--set-paper) 90%, white);
+}
+
+.l-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 16px;
+  background: color-mix(in srgb, var(--set-paper) 82%, white);
+}
+
+.l-dot { width: 12px; height: 12px; border-radius: 50%; background: #ff5f57; }
+.l-dot:nth-child(2) { background: #febc2e; }
+.l-dot:nth-child(3) { background: #28c840; }
+.l-title { flex: 1; padding-right: 52px; color: #9aa7b4; font-size: 0.85rem; text-align: center; }
+
+.l-body { padding: 24px; }
+.l-prompt { margin: 0 0 18px; color: #9aa7b4; font-size: 0.95rem; overflow-wrap: anywhere; }
+.l-host { color: var(--set-accent); font-weight: 700; }
+.l-command { color: #f0f6fc; }
+
+.l-profile { display: flex; align-items: flex-start; gap: 20px; margin-bottom: 18px; }
+.l-who { flex: 1; min-width: 0; }
+.l-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.slot-avatar, .slot-avatar > img:first-child { border-radius: 12px; }
+.min-handle, .min-social, .min-connections { justify-content: flex-start; }
+.min-info { margin-top: 10px; }
+.min-heading { text-align: left; }
+.slot-connections { margin-bottom: 26px; }
+.slot-comments { margin-top: 26px; }
+
+.l-cursor {
+  display: inline-block;
+  width: 9px;
+  height: 1.1em;
+  margin-left: 8px;
+  background: var(--set-accent);
+  vertical-align: text-bottom;
+  animation: l-blink 1.1s steps(1) infinite;
+}
+
+@keyframes l-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .l-cursor { animation: none; } }
+
+@media (max-width: 520px) {
+  :scope { padding: 12px 8px; }
+  .l-body { padding: 18px 14px; }
+  .l-profile { flex-direction: column; gap: 14px; }
+}

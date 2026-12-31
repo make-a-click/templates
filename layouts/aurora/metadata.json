@@ -1,0 +1,16 @@
+{
+  "name": "Aurora",
+  "shortDescription": "Soft northern lights behind a calm glass card.",
+  "longDescription": "Slow ribbons of light move behind your page while your profile sits on a dark glass card.\n\nPick the two colours of the lights, how fast they move and how wide the page is. People who asked their device for less motion see a still picture.",
+  "developer": "make-a.click",
+  "github": "make-a-click",
+  "version": "1.0.0",
+  "tags": ["animated", "dark", "glass"],
+  "settings": [
+    { "key": "first", "type": "color", "label": "First light", "default": "#3ddc97" },
+    { "key": "second", "type": "color", "label": "Second light", "default": "#5b6cff" },
+    { "key": "speed", "type": "range", "label": "Speed", "min": 0, "max": 3, "step": 0.5, "default": 1 },
+    { "key": "width", "type": "range", "label": "Page width", "min": 440, "max": 760, "step": 20, "unit": "px", "default": 580 },
+    { "key": "align", "type": "select", "label": "Profile position", "default": "center", "options": [{ "value": "center", "label": "Center" }, { "value": "left", "label": "Left" }] }
+  ]
+}

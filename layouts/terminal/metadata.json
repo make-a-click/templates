@@ -1,0 +1,16 @@
+{
+  "name": "Terminal",
+  "shortDescription": "Your page as a tidy terminal window, prompt included.",
+  "longDescription": "A monospace layout for people who live in the command line. Your profile opens like the output of a command, with your links right below it.\n\nChange the colour of the text, the name of the machine in the prompt and the command itself.",
+  "developer": "make-a.click",
+  "github": "make-a-click",
+  "version": "1.0.0",
+  "tags": ["monospace", "dark", "developer"],
+  "settings": [
+    { "key": "accent", "type": "color", "label": "Accent colour", "default": "#7ee787" },
+    { "key": "paper", "type": "color", "label": "Background", "default": "#0b0f14" },
+    { "key": "host", "type": "text", "label": "Machine name", "maxLength": 24, "default": "home" },
+    { "key": "command", "type": "text", "label": "Command", "maxLength": 40, "default": "whoami --verbose" },
+    { "key": "cursor", "type": "toggle", "label": "Blinking cursor", "default": true }
+  ]
+}
